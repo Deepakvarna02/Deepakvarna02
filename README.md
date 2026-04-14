@@ -2,12 +2,12 @@
 <h3 align="center">AI Agent Builder | Full Stack Developer</h3>
 
 <p align="left">
-	<img src="https://komarev.com/ghpvc/?username=deepakvarma02&label=Profile%20views&color=0e75b6&style=flat" alt="deepakvarma02" />
+	<img src="https://komarev.com/ghpvc/?username=deepakvarna02&label=Profile%20views&color=0e75b6&style=flat" alt="deepakvarna02" />
 </p>
 
 <p align="left">
 	<a href="https://github.com/ryo-ma/github-profile-trophy">
-		<img src="https://github-profile-trophy.vercel.app/?username=deepakvarma02" alt="deepakvarma02" />
+		<img src="https://github-profile-trophy.vercel.app/?username=deepakvarna02" alt="deepakvarna02" />
 	</a>
 </p>
 
@@ -17,7 +17,7 @@ I build practical AI agent systems and full stack products with a strong focus o
 
 - Currently building: **HealOs, AI Agent Systems, and Automation Projects**
 - Open to collaborate: [Claxrix, AI/ML and Full Stack Projects](https://clarixai-agency.vercel.app/)
-- Projects: [github.com/Deepakvarma02](https://github.com/Deepakvarma02)
+- Projects: [github.com/Deepakvarna02](https://github.com/Deepakvarna02)
 - Ask me about: **MERN Stack, AI Agents, APIs, JavaScript**
 - Contact: **kottapallideepakvarma2005@gmail.com**
 
@@ -38,9 +38,9 @@ I build practical AI agent systems and full stack products with a strong focus o
 
 ## GitHub Stats
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=deepakvarma02&show_icons=true&locale=en&layout=compact" alt="deepakvarma02" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=deepakvarna02&show_icons=true&locale=en&layout=compact" alt="deepakvarna02" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=deepakvarma02&show_icons=true&locale=en" alt="deepakvarma02" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=deepakvarna02&show_icons=true&locale=en" alt="deepakvarna02" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=deepakvarma02&" alt="deepakvarma02" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=deepakvarna02&" alt="deepakvarna02" /></p>
 
