@@ -1,40 +1,64 @@
-# Kottapalli Deepak Varma
+<p align="center">
+	<img src="./assets/profile-banner.svg" alt="Kottapalli Deepak Varma banner" width="100%" />
+</p>
 
-AI Agent Builder and Full Stack Developer focused on shipping practical products that blend automation, AI workflows, and clean user experience.
+<p align="center">
+	<img src="https://komarev.com/ghpvc/?username=deepakvarna02&label=Profile+Views&color=0f172a&style=for-the-badge" alt="Profile views" />
+	<img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20Automation-0f172a?style=for-the-badge&logo=openai&logoColor=white" alt="Focus AI Agents and Automation" />
+	<img src="https://img.shields.io/badge/Stack-MERN%20%7C%20TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=white" alt="MERN and TypeScript" />
+</p>
 
-## What I Do
+## About Me
 
-- Building HealOs, AI agent systems, and automation products
-- Designing full stack applications with production-ready APIs
-- Working across JavaScript and TypeScript ecosystems with MERN
-- Exploring LLM integration, orchestration, and developer tooling
+I build practical AI automation systems and full stack products that ship fast and scale reliably.
 
-## Current Focus
+- Building HealOs and agentic automation workflows
+- Designing production-ready APIs and web products
+- Working across MERN, TypeScript, and Python stacks
+- Open to collaboration on AI/ML and full stack delivery
 
-- AI-driven product development
-- End-to-end automation pipelines
-- Scalable web app architecture
-- Fast, maintainable developer workflows
+## Featured Work
 
-## Featured Projects
-
-- [Zeron Landing Page](https://github.com/Deepakvarna02/Zeron_landing-Page): Official landing experience for Zeron v4, an AI-powered Telegram bot
-- [Zeron Telegram Bot](https://github.com/Deepakvarna02/Zeron_Telegram_Bot): Production Telegram AI bot with Python, Claude AI, SQLite, monetization, and worker deployment
-- [Clarix AI Automation](https://github.com/Deepakvarna02/Clarix-Ai-Automation): MERN portfolio platform for AI automation case studies and lead workflows
+- [Zeron Landing Page](https://github.com/Deepakvarna02/Zeron_landing-Page): Official marketing experience for Zeron v4 with clear product storytelling and conversion-focused UX.
+- [Zeron Telegram Bot](https://github.com/Deepakvarna02/Zeron_Telegram_Bot): Production Telegram AI bot with Python, Claude AI, SQLite, monetization, and worker deployment.
+- [Clarix AI Automation](https://github.com/Deepakvarna02/Clarix-Ai-Automation): MERN platform for AI automation case studies, blog delivery, and lead capture workflows.
 
 ## Tech Stack
 
-`JavaScript` `TypeScript` `React` `Node.js` `Express` `MongoDB` `Python` `Tailwind CSS` `Git` `Linux`
+<p>
+	<img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+	<img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+	<img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+	<img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js" />
+	<img src="https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
+	<img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+	<img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+	<img src="https://img.shields.io/badge/Tailwind-111827?style=for-the-badge&logo=tailwind-css&logoColor=06B6D4" alt="Tailwind CSS" />
+	<img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+	<img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+</p>
+
+## GitHub Snapshot
+
+<p>
+	<img height="170" src="https://github-readme-stats.vercel.app/api?username=deepakvarna02&show_icons=true&theme=transparent&hide_border=true&title_color=e2e8f0&text_color=94a3b8&icon_color=38bdf8" alt="GitHub stats" />
+	<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakvarna02&layout=compact&theme=transparent&hide_border=true&title_color=e2e8f0&text_color=94a3b8" alt="Top languages" />
+</p>
 
 ## Connect
 
-- LinkedIn: [kottapalli-deepak-varma-338918281](https://www.linkedin.com/in/kottapalli-deepak-varma-338918281/)
-- X: [@Deepakvarma2005](https://twitter.com/Deepakvarma2005)
-- Email: [kottapallideepakvarma2005@gmail.com](mailto:kottapallideepakvarma2005@gmail.com)
-
-## Collaboration
-
-- Open to collaborate on AI/ML, agentic systems, and full stack products
-- Portfolio and agency work: [Clarix](https://clarixai-agency.vercel.app/)
-- All repositories: [github.com/Deepakvarna02](https://github.com/Deepakvarna02?tab=repositories)
+<p>
+	<a href="https://www.linkedin.com/in/kottapalli-deepak-varma-338918281/">
+		<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+	</a>
+	<a href="https://twitter.com/Deepakvarma2005">
+		<img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+	</a>
+	<a href="mailto:kottapallideepakvarma2005@gmail.com">
+		<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+	</a>
+	<a href="https://clarixai-agency.vercel.app/">
+		<img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+	</a>
+</p>
 

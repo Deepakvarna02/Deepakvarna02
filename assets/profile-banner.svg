@@ -1,0 +1,40 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="194" y1="78" x2="950" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="blur" x="860" y="-80" width="520" height="520" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="1120" cy="120" r="160" fill="#22D3EE" fill-opacity="0.2" filter="url(#blur)"/>
+
+  <g opacity="0.25">
+    <path d="M0 272L180 212L350 250L520 172L690 224L860 138L1030 184L1280 112" stroke="#60A5FA" stroke-width="2"/>
+    <path d="M0 296L220 244L390 280L560 216L740 264L920 190L1090 232L1280 184" stroke="#22D3EE" stroke-width="2"/>
+  </g>
+
+  <rect x="64" y="56" width="780" height="208" rx="20" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B"/>
+
+  <text x="96" y="118" fill="#E5E7EB" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">
+    Kottapalli Deepak Varma
+  </text>
+  <text x="96" y="154" fill="#93C5FD" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600">
+    AI Agent Builder | Full Stack Developer
+  </text>
+  <text x="96" y="194" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="16">
+    Building practical AI automation systems and robust MERN products
+  </text>
+  <text x="96" y="222" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="16">
+    focused on speed, reliability, and real user impact.
+  </text>
+
+  <rect x="96" y="238" width="236" height="8" rx="4" fill="url(#accent)"/>
+</svg>
