@@ -41,8 +41,16 @@ I build practical AI automation systems and full stack products that ship fast a
 ## GitHub Snapshot
 
 <p>
-	<img height="170" src="https://github-readme-stats.vercel.app/api?username=deepakvarna02&show_icons=true&theme=transparent&hide_border=true&title_color=e2e8f0&text_color=94a3b8&icon_color=38bdf8" alt="GitHub stats" />
-	<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakvarna02&layout=compact&theme=transparent&hide_border=true&title_color=e2e8f0&text_color=94a3b8" alt="Top languages" />
+	<img src="https://img.shields.io/github/followers/Deepakvarna02?style=for-the-badge&logo=github" alt="GitHub followers" />
+	<img src="https://img.shields.io/github/stars/Deepakvarna02/Zeron_landing-Page?style=for-the-badge&logo=github" alt="Zeron Landing Page stars" />
+	<img src="https://img.shields.io/github/stars/Deepakvarna02/Zeron_Telegram_Bot?style=for-the-badge&logo=github" alt="Zeron Telegram Bot stars" />
+	<img src="https://img.shields.io/github/stars/Deepakvarna02/Clarix-Ai-Automation?style=for-the-badge&logo=github" alt="Clarix AI Automation stars" />
+</p>
+
+<p>
+	<img src="https://img.shields.io/github/last-commit/Deepakvarna02/Zeron_landing-Page?style=for-the-badge&logo=github" alt="Zeron Landing Page last commit" />
+	<img src="https://img.shields.io/github/last-commit/Deepakvarna02/Zeron_Telegram_Bot?style=for-the-badge&logo=github" alt="Zeron Telegram Bot last commit" />
+	<img src="https://img.shields.io/github/last-commit/Deepakvarna02/Clarix-Ai-Automation?style=for-the-badge&logo=github" alt="Clarix AI Automation last commit" />
 </p>
 
 ## Connect
